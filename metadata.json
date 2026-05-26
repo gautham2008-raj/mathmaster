@@ -1,0 +1,6 @@
+{
+  "name": "MathMaster Pro",
+  "description": "An advanced mathematics solver with step-by-step solutions, differential equations, calculus, vectors, units conversion, scientific calculator, formulas library, and AI symbolics engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
